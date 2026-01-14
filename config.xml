@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module>
+    <name>dexpay</name>
+    <displayName><![CDATA[DEXPAY - Mobile Money & Card Payments]]></displayName>
+    <version><![CDATA[1.0.0]]></version>
+    <description><![CDATA[Accept Mobile Money payments (Wave, Orange Money, MTN, Moov) and Card payments with DEXPAY.]]></description>
+    <author><![CDATA[DEXPAY]]></author>
+    <tab><![CDATA[payments_gateways]]></tab>
+    <is_configurable>1</is_configurable>
+    <need_instance>1</need_instance>
+    <limited_countries></limited_countries>
+</module>
