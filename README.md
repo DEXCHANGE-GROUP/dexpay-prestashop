@@ -8,34 +8,6 @@ Accept Mobile Money and Card payments in your PrestaShop store with DEXPAY - the
 [![PHP](https://img.shields.io/badge/PHP-7.2%2B-777BB4)](https://php.net/)
 [![License](https://img.shields.io/badge/License-AFL%203.0-blue)](LICENSE)
 
-## ✨ Features
-
-- 💳 **Card Payments** - Visa, Mastercard
-- 📱 **Mobile Money** - Wave, Orange Money, MTN Money, Moov Money, Free Money, Wizall
-- 🌍 **15+ African Countries** - Senegal, Ivory Coast, Mali, Cameroon, and more
-- 🔒 **Secure** - PCI DSS compliant, encrypted transactions
-- 🧪 **Sandbox Mode** - Test payments without real money
-- ⚡ **Real-time Webhooks** - Instant payment notifications
-- 🌐 **Multi-language** - French & English included
-
-## 📦 Supported Payment Methods
-
-| Method | Countries |
-|--------|-----------|
-| 💳 Card (Visa/MC) | All supported countries |
-| 🌊 Wave | Senegal, Ivory Coast, Mali, Burkina Faso |
-| 🟠 Orange Money | Senegal, Mali, Ivory Coast, Cameroon, Guinea |
-| 🟡 MTN Money | Ivory Coast, Cameroon, Benin |
-| 🔵 Moov Money | Ivory Coast, Benin, Togo |
-| 🟢 Free Money | Senegal |
-| 💜 Wizall | Senegal |
-
-## 🌍 Supported Currencies
-
-- **XOF** - West African CFA franc (UEMOA)
-- **XAF** - Central African CFA franc (CEMAC)
-- **GNF** - Guinean franc
-
 ## 🚀 Installation
 
 ### Method 1: Upload via Back Office
@@ -48,6 +20,7 @@ Accept Mobile Money and Card payments in your PrestaShop store with DEXPAY - the
 ### Method 2: Manual Installation
 
 1. Download and extract the module:
+
 ```bash
 cd /path/to/prestashop/modules/
 git clone https://github.com/DEXCHANGE-GROUP/dexpay-prestashop.git dexpay
@@ -61,16 +34,16 @@ git clone https://github.com/DEXCHANGE-GROUP/dexpay-prestashop.git dexpay
 1. Go to **Modules → Module Manager → DEXPAY → Configure**
 2. Configure your settings:
 
-| Setting | Description |
-|---------|-------------|
-| **Sandbox Mode** | Enable for testing (no real charges) |
-| **Client Pays Fees** | Add transaction fees to customer's total |
-| **Production API Key** | Your live API Key (`pk_live_xxx`) |
-| **Production API Secret** | Your live API Secret (`sk_live_xxx`) |
-| **Sandbox API Key** | Your test API Key (`pk_test_xxx`) |
-| **Sandbox API Secret** | Your test API Secret (`sk_test_xxx`) |
-| **Webhook Secret** | Secret for webhook verification |
-| **Debug Mode** | Enable logging for troubleshooting |
+| Setting                   | Description                              |
+| ------------------------- | ---------------------------------------- |
+| **Sandbox Mode**          | Enable for testing (no real charges)     |
+| **Client Pays Fees**      | Add transaction fees to customer's total |
+| **Production API Key**    | Your live API Key (`pk_live_xxx`)        |
+| **Production API Secret** | Your live API Secret (`sk_live_xxx`)     |
+| **Sandbox API Key**       | Your test API Key (`pk_test_xxx`)        |
+| **Sandbox API Secret**    | Your test API Secret (`sk_test_xxx`)     |
+| **Webhook Secret**        | Secret for webhook verification          |
+| **Debug Mode**            | Enable logging for troubleshooting       |
 
 3. Click **Save**
 
@@ -131,6 +104,7 @@ The module will automatically update order statuses when payments are completed,
 ## 📝 Changelog
 
 ### v1.0.0 (2024)
+
 - Initial release
 - Support for Card and Mobile Money payments
 - Sandbox mode for testing
