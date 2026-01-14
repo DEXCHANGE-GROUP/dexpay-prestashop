@@ -1,6 +1,6 @@
 # DEXPAY for PrestaShop
 
-![DEXPAY](https://dexpay.africa/logo.png)
+![DEXPAY](logo.png)
 
 Accept Mobile Money and Card payments in your PrestaShop store with DEXPAY - the leading payment gateway for Africa.
 
