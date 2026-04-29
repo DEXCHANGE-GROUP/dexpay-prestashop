@@ -5,7 +5,7 @@
  * @author    DEXPAY <support@dexpay.africa>
  * @copyright 2024 DEXPAY
  * @license   https://opensource.org/licenses/AFL-3.0 Academic Free License 3.0 (AFL-3.0)
- * @version   1.0.0
+ * @version   1.0.1
  */
 
 if (!defined('_PS_VERSION_')) {
@@ -46,7 +46,7 @@ class DexPay extends PaymentModule
     {
         $this->name = 'dexpay';
         $this->tab = 'payments_gateways';
-        $this->version = '1.0.0';
+        $this->version = '1.0.1';
         $this->author = 'DEXPAY';
         $this->need_instance = 1;
         $this->ps_versions_compliancy = [
