@@ -45,13 +45,18 @@ class DexPayWebhookModuleFrontController extends ModuleFrontController
 
         $this->module->log('Webhook received: ' . $payload, 'info');
 
-        // Verify signature if secret is configured
+        // Verify signature if secret is configured.
+        // DexPay sends the HMAC in `X-Webhook-Signature`. We also look at the
+        // legacy `X-DexPay-Signature` header for backwards compatibility.
         $webhookSecret = Configuration::get('DEXPAY_WEBHOOK_SECRET');
         if (!empty($webhookSecret)) {
-            $signature = isset($_SERVER['HTTP_X_DEXPAY_SIGNATURE']) 
-                ? $_SERVER['HTTP_X_DEXPAY_SIGNATURE'] 
-                : '';
-            
+            $signature = '';
+            if (isset($_SERVER['HTTP_X_WEBHOOK_SIGNATURE'])) {
+                $signature = $_SERVER['HTTP_X_WEBHOOK_SIGNATURE'];
+            } elseif (isset($_SERVER['HTTP_X_DEXPAY_SIGNATURE'])) {
+                $signature = $_SERVER['HTTP_X_DEXPAY_SIGNATURE'];
+            }
+
             if (!DexPayAPI::verifyWebhookSignature($payload, $signature, $webhookSecret)) {
                 $this->module->log('Invalid webhook signature', 'error');
                 $this->respondError('Invalid signature', 401);
